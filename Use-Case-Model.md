@@ -1,0 +1,9 @@
+* [Gestisce Corso](https://github.com/claudio-unipv/Progetto-L/wiki/Use-Case:-Gestisce-Corso): Il professore accede al sistema autenticandosi e inserisce le informazioni richieste per la creazione di un nuovo corso. Il sistema valida le informazioni inserite e le memorizza in maniera persistente. Il corso è ora visibile agli studenti correttamente autenticati. Quando lo studente effettua l'iscrizione al corso, questa viene salvata dal sistema e notificata sia al professore che allo studente.  
+
+* [Gestisce Esame](https://github.com/claudio-unipv/Progetto-L/wiki/Use-Case:-Gestisce-Esame): Il professore accede al sistema autenticandosi e inserisce le informazioni richieste per la creazione di un nuovo esame. Il sistema valida le informazioni inserite e le memorizza in maniera persistente. L'esame è ora visibile al professore, che richiede al sistema di aprirne le prenotazioni. Il sistema rende visibile l'esame agli studenti autenticati che possono prenotarsi. Una volta sostenuto l'esame, il professore inserisce nel sistema la votazione ottenuta da ciascuno studente. Lo studente può visualizzare il voto ottenuto e scegliere se accettarlo o rifiutarlo. Se lo studente accetta, il sistema registra l’esito e il corso risulta superato. 
+
+* [Registra utente](https://github.com/claudio-unipv/Progetto-L/wiki/Use-Case:-Registra-Utente): Un nuovo utente, studente o professore, richiede di registrarsi inserendo le informazioni necessarie. Il sistema valida le informazioni inserite e se adeguate provvede a creare una nuova utenza. 
+
+* Login Utente: Un utente inserisce le credenziali necessarie per l’autenticazione. Il sistema controlla se le informazioni fornite sono valide e garantisce l’accesso all’utente.
+
+![Use Case Diagram](https://github.com/claudio-unipv/Progetto-L/blob/master/docs/UseCaseModel.png)

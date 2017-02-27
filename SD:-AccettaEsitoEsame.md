@@ -1,0 +1,1 @@
+![SDAccettaEsitoEsame](https://github.com/claudio-unipv/Progetto-L/blob/master/docs/SDAccettaEsitoEsame.png)

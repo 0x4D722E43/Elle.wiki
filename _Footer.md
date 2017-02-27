@@ -1,0 +1,1 @@
+Sviluppatori Progetto L: [Gianluca Caronte](https://github.com/0x4D722E43), [Gabriele Mirando](https://github.com/mirou23)

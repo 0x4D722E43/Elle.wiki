@@ -1,0 +1,1 @@
+![SSDGestisceEsame](https://github.com/claudio-unipv/Progetto-L/blob/master/docs/GestisceEsameSSD.png)

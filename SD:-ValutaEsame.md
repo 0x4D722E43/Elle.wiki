@@ -1,0 +1,1 @@
+![SDValutaEsame](https://github.com/claudio-unipv/Progetto-L/blob/master/docs/SDValutaEsame.png)
