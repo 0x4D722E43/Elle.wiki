@@ -10,8 +10,10 @@ Data is in _json_ format.
 
 Post data:
 `{email:"albert.einstein@unipv.it",password:"password"}`
+
 Result:
 `{Token:"SESSION-TOKEN",ttl:12241}`
+
 ###Getting all avviable exams  
 > web.org/Elle/api/v1/SESSION-TOKEN/Exams
 
